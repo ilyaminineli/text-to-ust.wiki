@@ -1,24 +1,52 @@
 # Home
 
-Welcome to the Hiro UST Generator v0.2.0 Wiki! 🎵
+Welcome to Hiro UST Generator! 🎵
 
-Hiro UST Generator automatically creates UST/USTX files from Japanese lyrics for UTAU voice synthesis.
+Automatically create singing voice synthesis files from Japanese lyrics.
 
 ## Quick Navigation
 
-### 🚀 Getting Started
-- **[Installation](Installation)** - Set up the application
-- **[Quick Start](Quick-Start)** - 5-minute overview
-- **[User Guide](User-Guide)** - Complete usage guide
+### 📖 Learn
+- **[Quick Start](Quick-Start)** - Get running in 5 minutes
+- **[User Guide](User-Guide)** - Complete feature guide
+- **[FAQ](FAQ)** - Questions answered
 
-### 📚 Learn More
-- **[Architecture](Architecture)** - How the system works
-- **[Usage Examples](Usage-Examples)** - Code examples and patterns
-- **[FAQ](FAQ)** - Frequently asked questions
+### 🔍 Understand
+- **[Architecture](Architecture)** - How it works
+- **[Usage Examples](Usage-Examples)** - Code patterns
 
-### 🔧 Advanced
-- **[Phase 2 Modules](Phase-2-Modules)** - Module API reference (for developers)
-- **[Phase 3 Checklist](Phase-3-Checklist)** - Development roadmap
+---
+
+## What It Does
+
+Hiro UST Generator converts Japanese text into UST/USTX files for UTAU voice synthesis:
+
+✅ **Phonemization** - Text → phonemes  
+✅ **Melody** - Intelligent pitch generation  
+✅ **Parameters** - Timing, voice, effects  
+✅ **Output** - Ready for UTAU/OpenUtau  
+
+---
+
+## Quick Example
+
+```
+Input: "きょう こんにちは"
+Settings: Alto, Major Pentatonic, Atamadaka accent
+Output: Complete UST file for singing
+```
+
+---
+
+## Start Here
+
+**New?** → [Quick Start](Quick-Start) (5 min)  
+**Have questions?** → [FAQ](FAQ)  
+**Ready to use?** → [User Guide](User-Guide)
+
+---
+
+**Version**: v0.2.0 | [Quick Start](Quick-Start) | [User Guide](User-Guide) | [FAQ](FAQ)
 
 ---
 
@@ -136,6 +164,7 @@ Click "🎵 Gen" and then "💾 Save" to create your UST file.
 
 **Last Updated**: March 2, 2026  
 **Status**: Stable & Production Ready ✅
+
 
 
 
