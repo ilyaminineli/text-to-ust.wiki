@@ -361,13 +361,6 @@ For a typical song with 100 notes:
 - **[Usage Examples](Usage-Examples)** - Code examples and patterns
 - **[FAQ](FAQ)** - Common questions answered
 
----
 
-<div align="center">
-
-**Hiro UST Generator v0.2.0**  
-Windows Only | Best with OpenUtau | [Quick Start](Quick-Start) • [User Guide](User-Guide) • [Home](Home)
-
-</div>
 
 
