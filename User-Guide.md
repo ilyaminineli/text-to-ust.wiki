@@ -2,9 +2,15 @@
 
 Complete guide to using Hiro UST Generator.
 
+> **⚠️ Windows Only** • **Recommended**: OpenUtau (most stable output)
+
 ## Getting Started
 
 ### 1. Launch the Application
+
+```bash
+python scripts/hiro_ust_dev.py
+```
 
 The main window will open with the song editor.
 
@@ -222,13 +228,24 @@ Use the **🎲 Randomize Seed** button to quickly try variations:
 
 ### UST Format
 - **Pros**: Wide compatibility, standard format
-- **Cons**: Limited features
-- **Use**: General UTAU projects
+- **Cons**: Limited features, character encoding issues
+- **Note**: ⚠️ May produce Chinese characters in UTAU (use OpenUtau instead)
+- **Use**: Only if OpenUtau unavailable
 
 ### USTX Format
-- **Pros**: More features, OpenUtau support
-- **Cons**: Newer format, less compatibility
-- **Use**: OpenUtau projects, advanced features
+- **Pros**: More features, OpenUtau support, stable output
+- **Cons**: Newer format
+- **Recommended**: ✅ Best option (use with OpenUtau)
+- **Use**: Default choice for best results
+
+### ✅ OpenUtau (Recommended)
+- **Cross-platform**: Windows, macOS, Linux
+- **Stable output**: No character encoding issues
+- **Modern format**: Full USTX support
+- **Best compatibility**: Recommended for all users
+- **Download**: [openutau.org](https://openutau.org)
+
+**Recommendation**: Use USTX format + OpenUtau for best results!
 
 ---
 
@@ -269,11 +286,6 @@ See [FAQ](FAQ) for more questions.
 ## Next Steps
 
 - **[Usage Examples](Usage-Examples)** - Code examples
-- **[Module Reference](Phase-2-Modules)** - Technical details
+- **[Architecture](Architecture)** - Technical details
 - **[FAQ](FAQ)** - Common questions
-
----
-
-**Version**: v0.2.0  
-**Last Updated**: March 2, 2026
 
