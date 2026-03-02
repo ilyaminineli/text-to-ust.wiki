@@ -34,5 +34,6 @@ Use defaults:
 3. Choose location
 4. Done!
 
+---
 
-
+**Ready to learn more?** → [User Guide](User-Guide)
