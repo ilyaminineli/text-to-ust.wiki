@@ -1,5 +1,7 @@
 # Wiki Navigation
 
+**⚠️ Windows Only • Best with OpenUtau**
+
 ## 📖 User Guide
 - **[Home](Home)** - Start here
 - **[Quick Start](Quick-Start)** - 5-minute guide
@@ -14,5 +16,3 @@
 
 **Need help?** → [FAQ](FAQ)  
 **Ready to use?** → [User Guide](User-Guide)
-
-
