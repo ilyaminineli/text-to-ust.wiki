@@ -1,5 +1,3 @@
----
-
 <div align="center">
 
 **Hiro UST Generator v0.2.0**  
