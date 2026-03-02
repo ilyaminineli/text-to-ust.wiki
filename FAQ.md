@@ -33,6 +33,14 @@ Currently, Japanese is the primary language. Romaji input is supported (e.g., "k
 
 [Check your license terms]
 
+### Q: Which platforms are supported?
+
+A: **Windows only** currently. macOS and Linux support coming in future versions.
+
+### Q: What synthesizer should I use?
+
+A: **OpenUtau (recommended)** for best results. Avoids character encoding issues with UTAU.
+
 ---
 
 ## Installation & Setup
@@ -111,38 +119,18 @@ A: Not in the current version. Settings are live, so adjust and preview before g
 ### Q: What's the difference between UST and USTX?
 
 A:
-| Format | Best For | Compatibility |
-|--------|----------|---|
-| **UST** | UTAU (Windows) | Very wide |
-| **USTX** | OpenUtau (all platforms) | Modern |
+| Format | Best For | Stability |
+|--------|----------|-----------|
+| **UST** | UTAU (Windows) | ⚠️ Has character encoding issues |
+| **USTX** | OpenUtau (all platforms) | ✅ Stable (recommended) |
 
-Choose based on your synthesizer.
+### Q: Which should I use?
 
-### Q: Can I edit generated files?
-
-A: Yes! Open them in UTAU or OpenUtau to edit notes, parameters, effects, etc.
-
-### Q: The generated file sounds robotic. How do I improve it?
-
-A: Try these settings:
-
-1. Enable "🎭 Lyrical Mode" (intelligent melody)
-2. Enable "🎼 Motif Memory" (consistent pitch patterns)
-3. Increase "Intone" to "Wide (3)" (smoother transitions)
-4. Add "Vibrato" envelope
-5. Adjust "Pre-Utterance" and "Voice Overlap"
-
-### Q: Notes are out of range for my voice bank
-
-A: Change the "Voice" setting to match your voice bank:
-- Soprano (high)
-- Alto (high-medium)
-- Tenor (low-medium)
-- Bass (low)
+A: **Use USTX + OpenUtau** for best results. UST in UTAU sometimes produces Chinese characters.
 
 ### Q: Can I use this with other synthesizers?
 
-A: Only with UTAU/OpenUtau which support UST format.
+A: Only with UTAU/OpenUtau which support UST format. **OpenUtau recommended** for stability.
 
 ---
 
@@ -342,11 +330,4 @@ A: Generates UST files compatible with any voice bank. You assign the bank in UT
 
 - **Check**: [User Guide](User-Guide)
 - **See Examples**: [Usage Examples](Usage-Examples)
-- **Browse**: [Phase 2 Modules](Phase-2-Modules) for technical details
-- **Report Issues**: [GitHub Issues](https://github.com)
-
----
-
-**Version**: v0.2.0  
-**Last Updated**: March 2, 2026
-
+- **Browse**: [Architecture](Architecture) for technical details
