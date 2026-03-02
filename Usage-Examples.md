@@ -476,5 +476,4 @@ except Exception as e:
 
 ---
 
-**More examples**: See [Phase 2 Modules](Phase-2-Modules) for complete API reference
-
+**More help?** → [User Guide](User-Guide) • [FAQ](FAQ) • [Architecture](Architecture)
