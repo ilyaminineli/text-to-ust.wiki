@@ -243,7 +243,7 @@ Use the **🎲 Randomize Seed** button to quickly try variations:
 - **Stable output**: No character encoding issues
 - **Modern format**: Full USTX support
 - **Best compatibility**: Recommended for all users
-- **Download**: [openutau.org](https://openutau.org)
+- **Download**: [OpenUtau](https://github.com/stakira/OpenUtau)
 
 **Recommendation**: Use USTX format + OpenUtau for best results!
 
